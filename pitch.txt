@@ -1,0 +1,4 @@
+Name: The Understudy
+Hook: The lead actor forgot her line, the audience is holding its breath, and you are the only understudy who knows what happens next.
+Core loop: In your first 30 seconds you grab a prop from the wings, step into the spotlight, and improvise the missing scene while the prompter whispers one word at a time.
+Why replay: Every night another actor forgets another line, a new set of props waits backstage, and each show you save earns you a bigger role while the audience remembers every flop.
